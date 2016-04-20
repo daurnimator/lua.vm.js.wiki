@@ -6,6 +6,6 @@
 </script>
 ```
 
-(assuming your "app.lua" exports astart function)
+(assuming your "app.lua" exports a start function)
 
 [Credit](https://github.com/kripken/lua.vm.js/issues/40#issuecomment-164356286).
