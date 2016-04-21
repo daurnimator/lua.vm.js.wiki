@@ -1,4 +1,4 @@
-Sadly `<script type="text/lua" src="/static/lua/app.lua"></script>` cannot be supported, as browsers always interpret the content as Javascript.
+Sadly `<script type="text/lua" src="/static/mycode.lua"></script>` cannot be supported, as browsers always interpret the content as Javascript.
 
 Instead, use lua.vm.js' built in HTTP searcher for `require`. As in normal lua, `.` will be converted into `/`, and `.lua` will be appended. So to run the code at relative HTTP url `/static/mycode.lua`, insert into the page:
 
